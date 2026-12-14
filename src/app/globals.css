@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: #071429;
+  --color-industrial: #0977D2;
+  --color-sky: #0FA5E9;
+  --color-steel: #64748C;
+  --color-white: #FFFFFF;
+  --font-sans: "Segoe UI", "Helvetica Neue", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FFFFFF;
+  color: #071429;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Rich luminous deep-navy to industrial-blue engineering grid */
+.bg-engineering-grid {
+  background-color: #071429;
+  background-image:
+    radial-gradient(circle at 86% 18%, rgba(15, 165, 233, 0.25) 0%, transparent 46%),
+    radial-gradient(circle at 12% 84%, rgba(9, 119, 210, 0.22) 0%, transparent 48%),
+    linear-gradient(135deg, rgba(7, 20, 41, 0.96) 0%, rgba(9, 119, 210, 0.30) 100%),
+    linear-gradient(to right, rgba(15, 165, 233, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 165, 233, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Subtle engineering grid for clean white sections */
+.bg-engineering-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(100, 116, 140, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(100, 116, 140, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Accessible focus ring using sky blue accent */
+*:focus-visible {
+  outline: 2px solid #0FA5E9;
+  outline-offset: 2px;
+}
+
+/* Hide native cursor only when CustomCursor is active on fine-pointer desktops */
+@media (pointer: fine) and (hover: hover) {
+  html.has-custom-cursor,
+  html.has-custom-cursor body,
+  html.has-custom-cursor a,
+  html.has-custom-cursor button,
+  html.has-custom-cursor [role="button"],
+  html.has-custom-cursor label {
+    cursor: none !important;
+  }
+
+  html.has-custom-cursor input:not([type="submit"]):not([type="button"]),
+  html.has-custom-cursor textarea,
+  html.has-custom-cursor select {
+    cursor: text !important;
+  }
+}
+
+@keyframes auronex-sensor-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-sensor-slow {
+  animation: auronex-sensor-spin 9s linear infinite;
+}
+
+.animate-sensor-scan {
+  animation: auronex-sensor-spin 2.4s linear infinite;
 }
