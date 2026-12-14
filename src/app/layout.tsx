@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import CustomCursor from "@/components/CustomCursor";
 import { COMPANY_INFO } from "@/data/siteData";
 
 export const metadata: Metadata = {
@@ -52,7 +51,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-[#FFFFFF] text-[#071429]">
-        <CustomCursor />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

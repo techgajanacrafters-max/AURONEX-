@@ -41,13 +41,13 @@ export default function Navbar() {
           className="group flex items-center gap-3 focus-visible:outline-none"
           aria-label="AURONEX INDIA GCC PRIVATE LIMITED Home"
         >
-          <div className="relative h-12 w-[108px] sm:h-14 sm:w-[128px] overflow-hidden rounded bg-[#FFFFFF] px-2 py-1.5">
+          <div className="relative h-[42px] w-[92px] sm:h-[46px] sm:w-[102px] overflow-hidden rounded bg-[#FFFFFF] px-1.5 py-1">
             <Image
               src={COMPANY_INFO.logoPath}
               alt="AURONEX INDIA GCC PRIVATE LIMITED Official Logo"
               fill
-              sizes="128px"
-              className="object-contain p-1"
+              sizes="102px"
+              className="object-contain p-0.5"
               priority
             />
           </div>

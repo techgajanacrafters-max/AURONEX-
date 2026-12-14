@@ -13,13 +13,13 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
             <Link href="/" className="inline-block">
-              <div className="relative h-16 w-[148px] overflow-hidden rounded bg-[#FFFFFF] px-2.5 py-1.5">
+              <div className="relative h-[54px] w-[120px] overflow-hidden rounded bg-[#FFFFFF] px-2 py-1">
                 <Image
                   src={COMPANY_INFO.logoPath}
                   alt="AURONEX INDIA GCC PRIVATE LIMITED Logo"
                   fill
-                  sizes="148px"
-                  className="object-contain p-1"
+                  sizes="120px"
+                  className="object-contain p-0.5"
                 />
               </div>
             </Link>
