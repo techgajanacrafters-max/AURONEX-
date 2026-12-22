@@ -88,16 +88,19 @@ export default function Footer() {
                 />
                 <span>{COMPANY_INFO.phone}</span>
               </a>
-              <a
-                href={`mailto:${COMPANY_INFO.email}`}
-                className="flex items-start gap-3 text-white/85 hover:text-[#0FA5E9] transition-colors break-all"
-              >
-                <Mail
-                  className="h-4 w-4 text-[#0FA5E9] shrink-0 mt-0.5"
-                  aria-hidden="true"
-                />
-                <span>{COMPANY_INFO.email}</span>
-              </a>
+              {COMPANY_INFO.emails.map((emailAddress) => (
+                <a
+                  key={emailAddress}
+                  href={`mailto:${emailAddress}`}
+                  className="flex items-start gap-3 text-white/85 hover:text-[#0FA5E9] transition-colors break-all"
+                >
+                  <Mail
+                    className="h-4 w-4 text-[#0FA5E9] shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  />
+                  <span>{emailAddress}</span>
+                </a>
+              ))}
             </div>
             <Link
               href="/contact"

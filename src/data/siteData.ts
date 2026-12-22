@@ -45,6 +45,11 @@ export const COMPANY_INFO = {
   phone: "+91 9042650740",
   rawPhone: "9042650740",
   email: "auronexindia.gcc@gmail.com",
+  emails: [
+    "auronexindia.gcc@gmail.com",
+    "admin@auronexgcc.com",
+    "support@auronexgcc.com",
+  ],
   logoPath: "/images/auronex-logo.png",
 } as const;
 
