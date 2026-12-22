@@ -46,7 +46,6 @@ export const COMPANY_INFO = {
   rawPhone: "9042650740",
   email: "auronexindia.gcc@gmail.com",
   emails: [
-    "auronexindia.gcc@gmail.com",
     "admin@auronexgcc.com",
     "support@auronexgcc.com",
   ],
