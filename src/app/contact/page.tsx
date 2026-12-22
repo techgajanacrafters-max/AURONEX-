@@ -81,14 +81,19 @@ export default function ContactPage() {
                     />
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-wider text-white/65">
-                        Official Business Email
+                        Official Business Emails
                       </p>
-                      <a
-                        href={`mailto:${COMPANY_INFO.email}`}
-                        className="mt-0.5 block font-semibold text-white hover:text-[#0FA5E9] transition-colors break-all"
-                      >
-                        {COMPANY_INFO.email}
-                      </a>
+                      <div className="mt-1 space-y-1">
+                        {COMPANY_INFO.emails.map((emailAddress) => (
+                          <a
+                            key={emailAddress}
+                            href={`mailto:${emailAddress}`}
+                            className="block font-semibold text-white hover:text-[#0FA5E9] transition-colors break-all"
+                          >
+                            {emailAddress}
+                          </a>
+                        ))}
+                      </div>
                     </div>
                   </div>
 
