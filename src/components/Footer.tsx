@@ -79,7 +79,9 @@ export default function Footer() {
             </h3>
             <div className="space-y-3 text-sm">
               <a
-                href={`tel:${COMPANY_INFO.rawPhone}`}
+                href={COMPANY_INFO.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-start gap-3 text-white/85 hover:text-[#0FA5E9] transition-colors"
               >
                 <Phone

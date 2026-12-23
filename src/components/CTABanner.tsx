@@ -59,11 +59,13 @@ export default function CTABanner({
                 {secondaryLabel}
               </Link>
               <a
-                href={`tel:${COMPANY_INFO.rawPhone}`}
+                href={COMPANY_INFO.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 pt-1 text-xs font-medium text-white/75 hover:text-[#0FA5E9] transition-colors"
               >
                 <PhoneCall className="h-3.5 w-3.5 text-[#0FA5E9]" aria-hidden="true" />
-                Direct Line: {COMPANY_INFO.phone}
+                WhatsApp: {COMPANY_INFO.phone}
               </a>
             </div>
           </div>

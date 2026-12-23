@@ -44,6 +44,7 @@ export const COMPANY_INFO = {
   tagline: "Engineering Intelligent Automation for Modern Industries.",
   phone: "+91 9042650740",
   rawPhone: "9042650740",
+  whatsappUrl: "https://wa.me/919042650740",
   email: "admin@auronexgcc.com",
   emails: [
     "admin@auronexgcc.com",

@@ -63,10 +63,12 @@ export default function ContactPage() {
                     />
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-wider text-white/65">
-                        Mobile / Direct Line
+                        WhatsApp / Direct Line
                       </p>
                       <a
-                        href={`tel:${COMPANY_INFO.rawPhone}`}
+                        href={COMPANY_INFO.whatsappUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="mt-0.5 block font-semibold text-white hover:text-[#0FA5E9] transition-colors"
                       >
                         {COMPANY_INFO.phone}

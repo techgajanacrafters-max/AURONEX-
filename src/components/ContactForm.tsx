@@ -376,9 +376,11 @@ export default function ContactForm() {
                 >
                   {COMPANY_INFO.email}
                 </a>{" "}
-                | Mobile:{" "}
+                | WhatsApp:{" "}
                 <a
-                  href={`tel:${COMPANY_INFO.rawPhone}`}
+                  href={COMPANY_INFO.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-[#0977D2] underline"
                 >
                   {COMPANY_INFO.phone}
