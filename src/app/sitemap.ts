@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://auronexindia.com";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://www.auronexgcc.com";
   const routes = ["", "/about", "/industries", "/solutions", "/contact"];
 
   return routes.map((route) => ({

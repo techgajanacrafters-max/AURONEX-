@@ -7,7 +7,7 @@ import { COMPANY_INFO } from "@/data/siteData";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://auronexindia.com"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.auronexgcc.com"
   ),
   title: {
     default: `${COMPANY_INFO.legalName} | Industrial Automation & Smart Manufacturing`,
@@ -29,18 +29,27 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
+    url: "/",
     siteName: COMPANY_INFO.legalName,
     title: `${COMPANY_INFO.legalName} | Engineering Intelligent Automation`,
     description:
       "Delivering intelligent industrial automation and engineering solutions designed to enhance operational efficiency, improve process reliability, and support smarter manufacturing.",
     images: [
       {
-        url: "/images/auronex-logo.png",
-        width: 1832,
-        height: 912,
+        url: "/images/og-preview.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
         alt: "AURONEX INDIA GCC PRIVATE LIMITED",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${COMPANY_INFO.legalName} | Engineering Intelligent Automation`,
+    description:
+      "Delivering intelligent industrial automation and engineering solutions designed to enhance operational efficiency, improve process reliability, and support smarter manufacturing.",
+    images: ["/images/og-preview.jpg"],
   },
 };
 
